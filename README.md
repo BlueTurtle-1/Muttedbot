@@ -29,6 +29,10 @@ Upload limits default to 20 MiB per file, a 15-second per-user cooldown, one con
 
 For an agent-oriented explanation of how the code and dependencies work, see [Muttedbot/docs.md](./docs.md).
 
-Start Command
+Build Docker container
 
-```npm start```
+```docker build -t muttedbot:local .```
+
+Start Docker container
+
+```docker run --name muttedbot --env-file .env muttedbot:local```
